@@ -17,14 +17,14 @@
 - Finish and reboot
 
   - "sudo apt-get update" | update system
-  - "sudo apt-get upgrade" | upgrade system
+  - "sudo apt-get upgrade" | upgrade system | This might take a while
   - "sudo systemctl enable ssh" | enables ssh service
   - "sudo systemctl start ssh" | starts ssh service
   - After restart you pi
 - Install motion library by running command:
   - "sudo apt-get install motion"
 - Configure motion(you can use cntrl+ w to search):
-  - "sudo nano /etc/motion/motion.conf" | opens motion configure file
+  - "sudo nano /etc/motion/motion.conf" | opens motion configure file -> Now you need changes values in file to respond values in below:
     - Daemon on
     - Framerate 5
     - Stream_quality 80
@@ -34,7 +34,7 @@
     - Width & height 1080x720
     - post_capture 5
 - hold cntrl+x and save changes
-- "sudo nano /etc/default/motion" | opens other configure file
+  - "sudo nano /etc/default/motion" | opens other configure file | Set:
   - start_motion_daemon yes
 - hold ctrl+x and save changes
   - "sudo service restart motion" | restarts motion 
