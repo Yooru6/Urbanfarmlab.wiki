@@ -1,0 +1,10 @@
+- Download raspberry pi imager from https://www.raspberrypi.org/software/
+- Install Raspberry Pi OS Lite on raspberry
+- Start up your pi device run commands: 
+  - "sudo apt-get update"
+  - "sudo apt-get upgrade"
+  - "sudo systemctl enable ssh"
+  - "sudo systemctl start ssh"
+  - After restart you pi
+- Install motion library by running command:
+  - "sudo apt-get install motion"
