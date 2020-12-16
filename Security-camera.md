@@ -9,7 +9,11 @@
   - "logout" | logout from the root user
 - login with  newname
   - "passwd" | change new password for newname for security reasons
-
+  - "sudo raspi-config" | enter configure mode
+  - Choose "System Options" and after that "Wireless LAN"
+  - Choose your country and enter your network information:
+    - SSID = name of network
+    - passphrase = password
   - "sudo apt-get update" | update system
   - "sudo apt-get upgrade" | upgrade system
   - "sudo systemctl enable ssh" | enables ssh service
