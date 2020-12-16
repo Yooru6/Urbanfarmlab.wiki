@@ -14,6 +14,8 @@
   - Choose your country and enter your network information:
     - SSID = name of network
     - passphrase = password
+- Finish and reboot
+
   - "sudo apt-get update" | update system
   - "sudo apt-get upgrade" | upgrade system
   - "sudo systemctl enable ssh" | enables ssh service
@@ -21,3 +23,17 @@
   - After restart you pi
 - Install motion library by running command:
   - "sudo apt-get install motion"
+- Configure motion(you can use cntrl+ w to search):
+  - "sudo nano /etc/motion/motion.conf" | opens motion configure file
+    - Daemon on
+    - Framerate 5
+    - Stream_quality 80
+    - Stream_localhost off
+    - Webcontrol_localhost off
+    - Quality 80
+    - Width & height 1080x720
+    - post_capture 5
+- hold cntrl+x and save changes
+- "sudo nano /etc/default/motion" | opens other configure file
+  - start_motion_daemon yes
+- hold ctrl+x and save changes
