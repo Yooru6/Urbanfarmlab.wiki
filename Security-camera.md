@@ -37,4 +37,4 @@
   - "sudo nano /etc/default/motion" | opens other configure file | Set:
   - start_motion_daemon yes
 - hold ctrl+x and save changes
-  - "sudo service restart motion" | restarts motion 
+  - "sudo service motion restart" | restarts motion 
