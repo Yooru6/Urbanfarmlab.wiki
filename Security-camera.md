@@ -3,11 +3,11 @@
 - Start up your pi device run commands:
   - "sudo passwd root" | enable root user
   - "logout" | logout from username pi
-  - login with root user
+- login with root user
   - "usermod -l newname pi" | renames username pi. you can replace "newname" part with desired username.
   - "usermod -m -d /home/newname newname" | changes name of home directory to reflect new username.
   - "logout" | logout from the root user
-  - login with  newname
+- login with  newname
   - "passwd" | change new password for newname for security reasons
 
   - "sudo apt-get update" | update system
