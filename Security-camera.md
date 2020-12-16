@@ -1,10 +1,19 @@
 - Download raspberry pi imager from https://www.raspberrypi.org/software/
-- Install Raspberry Pi OS Lite on raspberry
-- Start up your pi device run commands: 
-  - "sudo apt-get update"
-  - "sudo apt-get upgrade"
-  - "sudo systemctl enable ssh"
-  - "sudo systemctl start ssh"
+- Install Raspberry Pi OS Lite on memorycard with imager
+- Start up your pi device run commands:
+  - "sudo passwd root" | enable root user
+  - "logout" | logout from username pi
+  - login with root user
+  - "usermod -l newname pi" | renames username pi. you can replace "newname" part with desired username.
+  - "usermod -m -d /home/newname newname" | changes name of home directory to reflect new username.
+  - "logout" | logout from the root user
+  - login with  newname
+  - "passwd" | change new password for newname for security reasons
+
+  - "sudo apt-get update" | update system
+  - "sudo apt-get upgrade" | upgrade system
+  - "sudo systemctl enable ssh" | enables ssh service
+  - "sudo systemctl start ssh" | starts ssh service
   - After restart you pi
 - Install motion library by running command:
   - "sudo apt-get install motion"
