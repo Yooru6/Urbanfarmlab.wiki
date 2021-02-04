@@ -7,7 +7,7 @@ The Mikrokosmos has also been provided with an open-API with which anyone can ac
 
 <img src="https://github.com/Yooru6/Urbanfarmlab/blob/main/Pictures/Mikrokosmos-diagram1.PNG" width="100%" height="100%">
 
-[From here](https://github.com/Yooru6/Urbanfarmlab/tree/main/Particle-Mikrokosmos) you will find the work steps and source codes related to building a Mikrokosmos measurment device.
+[From here](https://github.com/Yooru6/Urbanfarmlab/wiki/Installation-Guide) you will find the work steps and source codes related to building a Mikrokosmos measurment device.
 
 ## Parts for measuring equipment
 From below you find list of required parts. You also need cables and breadbroad which aren't included in the lists.
