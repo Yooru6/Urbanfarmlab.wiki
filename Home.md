@@ -10,7 +10,9 @@ The Mikrokosmos has also been provided with an open-API with which anyone can ac
 [From here](https://github.com/Yooru6/Urbanfarmlab/wiki/Installation-Guide) you will find the work steps and source codes related to building a Mikrokosmos measurment device.
 
 ## Parts for measuring equipment
-From below you find list of required parts. You also need cables and breadbroad which aren't included in the lists.
+<img src="https://github.com/Yooru6/Urbanfarmlab/blob/main/Pictures/Measuring%20device.jpeg" width="40%" height="40%">
+
+From below you will find a list of required parts. You also need cables and breadbroad which aren't included in the lists.
 
 ### Basic parts
 | Parameter | Sensor | Info |
