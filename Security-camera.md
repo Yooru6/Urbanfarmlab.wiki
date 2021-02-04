@@ -1,6 +1,8 @@
-- Download raspberry pi imager from https://www.raspberrypi.org/software/
+Step-by-Step guide to make remote security camera from raspberry pi and usb-camera by using motion library
+
+- Download raspberry pi imager from https://www.raspberrypi.org/software/ to your computer and install it
 - Install Raspberry Pi OS Lite on memorycard with imager
-- Start up your pi device run commands:
+- Start up your raspberry pi device and run commands:
   - "sudo passwd root" | enable root user
   - "logout" | logout from username pi
 - login with root user
