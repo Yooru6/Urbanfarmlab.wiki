@@ -1,5 +1,6 @@
-Step-by-Step guide to make remote security camera from raspberry pi and usb-camera by using motion library
+Step-by-Step guide to make remote security camera from raspberry pi and usb-camera by using motion library. 
 
+## Making new user enabling Wifi connection
 - Download raspberry pi imager from https://www.raspberrypi.org/software/ to your computer and install it
 - Install Raspberry Pi OS Lite on memorycard with imager
 - Start up your raspberry pi device and run commands:
@@ -18,6 +19,7 @@ Step-by-Step guide to make remote security camera from raspberry pi and usb-came
     - passphrase = password
 - Finish and reboot
 
+## Updating raspberry pi and installing Motion library
   - "sudo apt-get update" | update system
   - "sudo apt-get upgrade" | upgrade system | This might take a while
   - "sudo systemctl enable ssh" | enables ssh service
