@@ -1,3 +1,4 @@
+# Mikrokosmos
 <img src="https://github.com/Yooru6/Urbanfarmlab/blob/main/Pictures/Mikrokosmos.jpg" width="50%" height="50%">
 
 The Mikrokosmos is a greenhouse equipped with measuring equipment and it is located on the Metropolia's Myyrmäki campus. It is equipped with an ebb and flow hydroponic system and the growing medium used is leca-gravel. The climate of Mikrokosmos is optimized to be optimal for plant growth. Mikrokosmos's climate related data is collected by sensors and stored in a firebase database and on a google sheet by utilizing Particle Cloud and Google Cloud Platform. Sensor data is stored in a database every 30 minutes.
@@ -8,11 +9,17 @@ The Mikrokosmos has also been provided with an open-API with which anyone can ac
 
 [From here](https://github.com/Yooru6/Urbanfarmlab/tree/main/Particle-Mikrokosmos) you will find the work steps and source codes related to building a Mikrokosmos measurment device.
 
-## Particle - Mikrokosmos
-Here you will find the code used for the Mikrokosmos measuring equipment.
+## Parts for measuring equipment
+From below you find list of required parts. You also need cables and breadbroad which aren't included in the lists.
 
-The measuring equipment was built with Particle-Photon and uses the sensors listed below:
+### Basic parts
+| Parameter | Sensor | Info |
+| ----------- | ----------- | ----------- |
+| Microcontroller | Particle Photon |[Datasheet](https://docs.particle.io/datasheets/wi-fi/photon-datasheet/ "Particle Photon datasheet")|
+| Case | device case 225x200x110 |[Biltema](https://www.biltema.fi/rakentaminen/sahkoasennustarvikkeet/asennusputket/laitekotelo-2000021290 "Device case")|
+| Wifi antenna | WIFI-ANTENNA 2,4GHz U.FL-Ipex 100mm |[Partco](https://www.partco.fi/en/antennas/wifigsm3g4g-antennas/18982-by2400fpcb.html "Wifi antenna 2.4ghz")|
 
+### Sensors
 | Parameter | Sensor | Info |
 | ----------- | ----------- | ----------- |
 | Temperature & Humidity | DHT22 |[Adafruit](https://www.adafruit.com/product/385 "Adafruit-DHT22")|
