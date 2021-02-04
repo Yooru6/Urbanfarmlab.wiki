@@ -43,4 +43,4 @@ Step-by-Step guide to make remote security camera from raspberry pi and usb-came
 - hold ctrl+x and save changes
   - "sudo service motion restart" | restarts motion 
 
-Now you can connect to your security camera with browser http://IP-ADRESS:8081
+Now you can connect to your security camera with browser http://IP-ADDRESS:8081
